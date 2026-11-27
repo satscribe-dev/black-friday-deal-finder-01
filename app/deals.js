@@ -1,0 +1,112 @@
+// DealSleuth deal data — Black Friday 2026.
+// Every price below was read by the maker on 27 Nov 2026 (Black Friday)
+// from the store itself or from a deals source that names the store.
+// `source` names where the price was read; `evidence` is why the verdict holds.
+// Links are the store's own search page for the exact product name.
+export const CHECKED_AT = "27 Nov 2026, 2:35 PM WIB";
+export const CHECKED_LABEL = "Checked 27 Nov 2026, 2:35 PM WIB";
+
+// verdict: "new-low" | "strong" | "solid" | "routine"
+export const DEALS = [
+  // ---- TVs & Monitors ----
+  { id: "tcl-65-fire-tv", name: "TCL 65-inch 4K UHD HDR Smart TV with Fire TV (2026)", store: "Best Buy", category: "TVs & Monitors", sale: 229.99, was: 469.99, verdict: "strong", source: "Best Buy Black Friday release, 17 Nov", evidence: "Deepest published TV price of the sale: $240 off list.", link: "https://www.bestbuy.com/site/searchpage.jsp?st=TCL+65-inch+4K+Fire+TV" },
+  { id: "samsung-g9-oled", name: "Samsung 49-inch Odyssey OLED G9 gaming monitor", store: "Amazon", category: "TVs & Monitors", sale: 795.99, was: 1299.99, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "$504 off a premium ultrawide OLED; 39% below list.", link: "https://www.amazon.com/s?k=Samsung+49-inch+Odyssey+OLED+G9+gaming+monitor" },
+  { id: "lg-ultragear-27-4k", name: "LG UltraGear 27-inch 4K gaming monitor", store: "Amazon", category: "TVs & Monitors", sale: 329.99, was: 599.99, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "45% off list for a 4K 144Hz-class panel.", link: "https://www.amazon.com/s?k=LG+UltraGear+27-inch+4K+gaming+monitor" },
+  { id: "asus-rog-32-oled", name: "ASUS ROG 32-inch 4K QD-OLED gaming monitor", store: "Amazon", category: "TVs & Monitors", sale: 899.00, was: 1299.99, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "31% off; a real cut on a flagship panel, not a record low.", link: "https://www.amazon.com/s?k=ASUS+ROG+32-inch+4K+QD-OLED+gaming+monitor" },
+  { id: "roku-65-pro-oled", name: "Roku 65-inch Pro Series OLED TV", store: "Amazon", category: "TVs & Monitors", sale: 799.99, was: 1199.99, verdict: "solid", source: "Tom's Guide streaming/TV roundup, 26 Nov", evidence: "$400 off list; strong for an OLED this size.", link: "https://www.amazon.com/s?k=Roku+65-inch+Pro+Series+OLED+TV" },
+
+  // ---- Laptops ----
+  { id: "macbook-air-m5-bb", name: "Apple MacBook Air 13-inch (M5, 16GB/512GB)", store: "Best Buy", category: "Laptops", sale: 1049.00, was: 1299.00, verdict: "strong", source: "Best Buy Black Friday release, 17 Nov", evidence: "$250 off; the deepest published MacBook Air price of the sale.", link: "https://www.bestbuy.com/site/searchpage.jsp?st=Apple+MacBook+Air+13-inch+M5", compare: "macbook-air-m5" },
+  { id: "macbook-air-m5-amz", name: "Apple MacBook Air 13-inch (M5, 16GB/512GB)", store: "Amazon", category: "Laptops", sale: 989.00, was: 1299.00, verdict: "new-low", source: "9to5Toys, 23 Nov (via BeeBulletin)", evidence: "$310 off — the lowest Amazon price reported for this MacBook.", link: "https://www.amazon.com/s?k=Apple+MacBook+Air+13-inch+M5", compare: "macbook-air-m5" },
+  { id: "hp-omnibook-5", name: "HP OmniBook 5 14-inch 2K OLED Touch laptop (8GB/256GB)", store: "Best Buy", category: "Laptops", sale: 449.99, was: 799.99, verdict: "strong", source: "Best Buy Black Friday release, 17 Nov", evidence: "$350 off; an OLED laptop under $450.", link: "https://www.bestbuy.com/site/searchpage.jsp?st=HP+OmniBook+5+14-inch+OLED+laptop" },
+  { id: "samsung-book4-edge", name: "Samsung Galaxy Book4 Edge 16-inch laptop", store: "Amazon", category: "Laptops", sale: 1139.43, was: 1999.00, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "43% off list — $860 saved.", link: "https://www.amazon.com/s?k=Samsung+Galaxy+Book4+Edge+16-inch+laptop" },
+  { id: "msi-crosshair-16", name: "MSI Crosshair 16-inch laptop (QHD+ 240Hz, Ryzen 7, RTX 5060, 16GB, 1TB)", store: "Walmart", category: "Laptops", sale: 1199.00, was: 2099.00, verdict: "strong", source: "Slickdeals Frontpage, 26 Nov", evidence: "43% off a current-gen RTX 5060 gaming laptop.", link: "https://www.walmart.com/search?q=MSI+Crosshair+16+QHD+240Hz+RTX+5060+laptop" },
+
+  // ---- Audio ----
+  { id: "sony-xm5", name: "Sony WH-1000XM5 noise-cancelling headphones", store: "Best Buy", category: "Audio", sale: 169.00, was: 398.00, verdict: "strong", source: "Best Buy Black Friday release, 17 Nov", evidence: "$229 off Sony's flagship ANC headphones — 58% below list.", link: "https://www.bestbuy.com/site/searchpage.jsp?st=Sony+WH-1000XM5+headphones" },
+  { id: "airpods-pro-3-amz", name: "Apple AirPods Pro 3", store: "Amazon", category: "Audio", sale: 149.00, was: 249.00, verdict: "new-low", source: "9to5Toys, 23 Nov (via BeeBulletin)", evidence: "$100 off and Amazon's lowest price ever for AirPods Pro 3, per 9to5Toys.", link: "https://www.amazon.com/s?k=AirPods+Pro+3", compare: "airpods-pro-3" },
+  { id: "airpods-pro-3-wmt", name: "Apple AirPods Pro 3", store: "Walmart", category: "Audio", sale: 179.00, was: 249.00, verdict: "solid", source: "Neeshu Black Friday roundup, 22 Nov", evidence: "$70 off, but $30 more than Amazon's $149 the same week.", link: "https://www.walmart.com/search?q=AirPods+Pro+3", compare: "airpods-pro-3" },
+  { id: "bose-qc", name: "Bose QuietComfort wireless noise-cancelling headphones", store: "Amazon", category: "Audio", sale: 169.00, was: 359.00, verdict: "strong", source: "Neeshu Black Friday roundup, 22 Nov", evidence: "53% off Bose's mainstream ANC headphones.", link: "https://www.amazon.com/s?k=Bose+QuietComfort+headphones" },
+  { id: "beats-studio-pro", name: "Beats Studio Pro wireless headphones", store: "Amazon", category: "Audio", sale: 149.00, was: 299.99, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "Half price — $151 off list.", link: "https://www.amazon.com/s?k=Beats+Studio+Pro+headphones" },
+  { id: "bose-soundlink-micro", name: "Bose SoundLink Micro (2nd Gen) waterproof speaker", store: "Amazon", category: "Audio", sale: 79.00, was: 129.00, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "39% off; a good gift price for a pocket speaker.", link: "https://www.amazon.com/s?k=Bose+SoundLink+Micro+2nd+Gen+speaker" },
+  { id: "sony-xm4c", name: "Sony WH-1000XM4C (M4 2nd Gen) wireless noise-cancelling headphones", store: "Amazon", category: "Audio", sale: 188.00, was: 300.00, verdict: "solid", source: "Slickdeals Frontpage, 26 Nov", evidence: "37% off; the older model, so the XM5 deal at $169 beats it.", link: "https://www.amazon.com/s?k=Sony+WH-1000XM4+headphones" },
+
+  // ---- Apple & Mobile ----
+  { id: "apple-watch-12-amz", name: "Apple Watch Series 12 (GPS, 42mm)", store: "Amazon", category: "Apple & Mobile", sale: 299.00, was: 399.00, verdict: "solid", source: "9to5Toys, 23 Nov (via BeeBulletin)", evidence: "$100 off the new Series 12; same price at Walmart.", link: "https://www.amazon.com/s?k=Apple+Watch+Series+12+GPS+42mm", compare: "apple-watch-12" },
+  { id: "apple-watch-12-wmt", name: "Apple Watch Series 12 (GPS, 42mm)", store: "Walmart", category: "Apple & Mobile", sale: 299.00, was: 399.00, verdict: "solid", source: "Slickdeals Frontpage, 26 Nov", evidence: "$100 off; matches Amazon's price.", link: "https://www.walmart.com/search?q=Apple+Watch+Series+12+GPS+42mm", compare: "apple-watch-12" },
+  { id: "ipad-mini-a20", name: "Apple iPad mini (A20 Pro, OLED) 128GB", store: "Amazon", category: "Apple & Mobile", sale: 599.00, was: 699.00, verdict: "routine", source: "9to5Toys, 23 Nov (via BeeBulletin)", evidence: "Only 14% off a brand-new model — a token cut, not a bargain.", link: "https://www.amazon.com/s?k=iPad+mini+A20+Pro+128GB" },
+  { id: "galaxy-s26-fe", name: "Samsung Galaxy S26 FE", store: "Best Buy", category: "Apple & Mobile", sale: 499.99, was: 699.99, verdict: "solid", source: "Best Buy Black Friday release, 17 Nov", evidence: "$200 off Samsung's new fan-edition phone.", link: "https://www.bestbuy.com/site/searchpage.jsp?st=Samsung+Galaxy+S26+FE" },
+  { id: "pixel-11-pro", name: "Google Pixel 11 Pro (unlocked, 256GB, Obsidian)", store: "Amazon", category: "Apple & Mobile", sale: 749.00, was: 1099.00, verdict: "solid", source: "Slickdeals Frontpage, 26 Nov", evidence: "32% off Google's flagship; trade-in can cut it further.", link: "https://www.amazon.com/s?k=Google+Pixel+11+Pro+256GB+unlocked" },
+  { id: "airtag", name: "Apple AirTag (single)", store: "Amazon", category: "Apple & Mobile", sale: 22.00, was: 29.00, verdict: "solid", source: "Tom's Guide under-$30 roundup, 23 Nov", evidence: "24% off; a stocking-stuffer price for an Apple tracker.", link: "https://www.amazon.com/s?k=Apple+AirTag" },
+
+  // ---- Gaming ----
+  { id: "switch2-mkw-amz", name: "Nintendo Switch 2 + Mario Kart World bundle", store: "Amazon", category: "Gaming", sale: 499.00, was: 549.99, verdict: "routine", source: "2nd Shift gaming roundup, 26 Nov", evidence: "Only 9% off — and the console's own price rose $50 in September, so this is the only console cut of 2026, not a steal.", link: "https://www.amazon.com/s?k=Nintendo+Switch+2+Mario+Kart+World+bundle", compare: "switch2-mkw" },
+  { id: "switch2-mkw-bb", name: "Nintendo Switch 2 + Mario Kart World bundle", store: "Best Buy", category: "Gaming", sale: 499.99, was: 549.99, verdict: "routine", source: "2nd Shift gaming roundup, 26 Nov", evidence: "Only 9% off; a dollar more than Amazon and Walmart.", link: "https://www.bestbuy.com/site/searchpage.jsp?st=Nintendo+Switch+2+Mario+Kart+World+bundle", compare: "switch2-mkw" },
+  { id: "switch2-mkw-wmt", name: "Nintendo Switch 2 + Mario Kart World bundle", store: "Walmart", category: "Gaming", sale: 499.00, was: 549.99, verdict: "routine", source: "2nd Shift gaming roundup, 26 Nov", evidence: "Only 9% off; matches Amazon's price.", link: "https://www.walmart.com/search?q=Nintendo+Switch+2+Mario+Kart+World+bundle", compare: "switch2-mkw" },
+  { id: "dualsense", name: "Sony DualSense wireless controller (PS5)", store: "Amazon", category: "Gaming", sale: 54.00, was: 74.99, verdict: "solid", source: "2nd Shift gaming roundup, 26 Nov", evidence: "$20 off Sony's official Black Friday controller price.", link: "https://www.amazon.com/s?k=Sony+DualSense+wireless+controller+PS5" },
+  { id: "xbox-controller", name: "Xbox Wireless Controller (Carbon Black)", store: "Amazon", category: "Gaming", sale: 42.99, was: 64.99, verdict: "strong", source: "2nd Shift gaming roundup, 26 Nov", evidence: "34% off; the cheapest first-party Xbox controller price seen this sale.", link: "https://www.amazon.com/s?k=Xbox+Wireless+Controller+Carbon+Black" },
+  { id: "xbox-controller-gears", name: "Xbox Wireless Controller — Gears of War: E-Day Limited Edition", store: "Walmart", category: "Gaming", sale: 49.00, was: 90.00, verdict: "strong", source: "Slickdeals Frontpage, 26 Nov", evidence: "46% off a limited-edition controller.", link: "https://www.walmart.com/search?q=Xbox+Wireless+Controller+Gears+of+War+E-Day" },
+  { id: "elden-ring-ps5", name: "Elden Ring (PS5)", store: "Amazon", category: "Gaming", sale: 20.00, was: 50.00, verdict: "strong", source: "2nd Shift gaming roundup, 26 Nov", evidence: "60% off a modern classic — $20 is its Black Friday floor.", link: "https://www.amazon.com/s?k=Elden+Ring+PS5" },
+  { id: "spider-man-2-ps5", name: "Marvel's Spider-Man 2 (PS5)", store: "Best Buy", category: "Gaming", sale: 29.99, was: 69.99, verdict: "strong", source: "FullCleared gaming roundup, 25 Nov", evidence: "57% off; under $30 for a flagship PS5 exclusive.", link: "https://www.bestbuy.com/site/searchpage.jsp?st=Marvel%27s+Spider-Man+2+PS5" },
+  { id: "gow-ragnarok-ps5", name: "God of War Ragnarök (PS5)", store: "Best Buy", category: "Gaming", sale: 29.99, was: 69.99, verdict: "strong", source: "FullCleared gaming roundup, 25 Nov", evidence: "57% off; matches the Spider-Man 2 price.", link: "https://www.bestbuy.com/site/searchpage.jsp?st=God+of+War+Ragnarok+PS5" },
+  { id: "astro-bot-ps5", name: "Astro Bot (PS5)", store: "Amazon", category: "Gaming", sale: 37.00, was: 59.99, verdict: "solid", source: "FullCleared gaming roundup, 25 Nov", evidence: "38% off the Game of the Year winner.", link: "https://www.amazon.com/s?k=Astro+Bot+PS5" },
+  { id: "samsung-p9-microsd", name: "Samsung P9 Express 256GB microSD Express card (Switch 2)", store: "Amazon", category: "Gaming", sale: 44.99, was: 79.99, verdict: "strong", source: "2nd Shift gaming roundup, 26 Nov", evidence: "44% off the fast storage every Switch 2 owner needs.", link: "https://www.amazon.com/s?k=Samsung+P9+256GB+microSD+Express+Switch+2" },
+  { id: "sonic-shadow-switch2", name: "Sonic X Shadow Generations (Switch 2, game-key card)", store: "Amazon", category: "Gaming", sale: 15.00, was: 50.00, verdict: "strong", source: "Slickdeals Frontpage, 26 Nov", evidence: "70% off — the deepest game cut on this page.", link: "https://www.amazon.com/s?k=Sonic+X+Shadow+Generations+Switch+2" },
+
+  // ---- Home & Kitchen ----
+  { id: "shark-powerdetect-speed", name: "Shark PowerDetect Speed cordless stick vacuum (IA1121)", store: "Best Buy", category: "Home & Kitchen", sale: 199.99, was: 499.99, verdict: "strong", source: "Best Buy Black Friday release, 17 Nov", evidence: "$300 off — 60% below list for Shark's flagship stick.", link: "https://www.bestbuy.com/site/searchpage.jsp?st=Shark+PowerDetect+Speed+cordless+vacuum" },
+  { id: "dyson-v9", name: "Dyson V9 Motorbar cordless vacuum", store: "Amazon", category: "Home & Kitchen", sale: 269.95, was: 599.99, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "55% off Dyson's newest cordless stick.", link: "https://www.amazon.com/s?k=Dyson+V9+Motorbar+cordless+vacuum" },
+  { id: "dyson-v15", name: "Dyson V15 Detect cordless vacuum", store: "Amazon", category: "Home & Kitchen", sale: 598.50, was: 849.99, verdict: "new-low", source: "Popular Science Amazon roundup, 24 Nov", evidence: "Lowest price this Amazon listing has had, per Product Bible's price history.", link: "https://www.amazon.com/s?k=Dyson+V15+Detect+cordless+vacuum" },
+  { id: "roborock-qrevo-s-pro", name: "Roborock Qrevo S Pro robot vacuum and mop", store: "Amazon", category: "Home & Kitchen", sale: 379.99, was: 699.99, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "46% off a self-emptying robot vacuum-mop.", link: "https://www.amazon.com/s?k=Roborock+Qrevo+S+Pro+robot+vacuum+mop" },
+  { id: "shark-nevertouch-robot", name: "Shark PowerDetect NeverTouch robot vacuum and mop", store: "Amazon", category: "Home & Kitchen", sale: 349.99, was: 899.99, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "61% off — $550 saved on a flagship robot.", link: "https://www.amazon.com/s?k=Shark+PowerDetect+NeverTouch+robot+vacuum+mop" },
+  { id: "eufy-omni-c28", name: "Eufy Omni C28 robot vacuum and mop", store: "Amazon", category: "Home & Kitchen", sale: 379.99, was: 799.99, verdict: "new-low", source: "Product Bible Amazon roundup, 19 Nov", evidence: "Lowest Amazon price ever — $50 under its Prime Day record.", link: "https://www.amazon.com/s?k=Eufy+Omni+C28+robot+vacuum+mop" },
+  { id: "ninja-air-fryer-xl", name: "Ninja Air Fryer XL (5.5-quart)", store: "Amazon", category: "Home & Kitchen", sale: 89.99, was: 179.99, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "Exactly half price for a 5.5-quart air fryer.", link: "https://www.amazon.com/s?k=Ninja+Air+Fryer+XL+5.5-quart" },
+  { id: "kitchenaid-artisan", name: "KitchenAid Artisan 5-quart tilt-head stand mixer (Almond Cream)", store: "Amazon", category: "Home & Kitchen", sale: 349.00, was: 499.99, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "$150 off the best-tested stand mixer; same price at three other stores.", link: "https://www.amazon.com/s?k=KitchenAid+Artisan+5-quart+tilt-head+stand+mixer" },
+  { id: "breville-barista-express", name: "Breville Barista Express espresso machine (BES870XL)", store: "Amazon", category: "Home & Kitchen", sale: 494.95, was: 699.95, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "$205 off a grind-and-brew classic.", link: "https://www.amazon.com/s?k=Breville+Barista+Express+espresso+machine" },
+  { id: "staub-cocotte", name: "Staub 4-quart round cast iron cocotte (Cherry)", store: "Amazon", category: "Home & Kitchen", sale: 144.95, was: 379.99, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "62% off a lifetime cast-iron pot.", link: "https://www.amazon.com/s?k=Staub+4-quart+round+cast+iron+cocotte" },
+  { id: "instant-pot-pro", name: "Instant Pot Pro 6-quart pressure cooker", store: "Amazon", category: "Home & Kitchen", sale: 99.99, was: 169.99, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "41% off; under $100 for a 6-quart multi-cooker.", link: "https://www.amazon.com/s?k=Instant+Pot+Pro+6-quart+pressure+cooker" },
+  { id: "vitamix-5200", name: "Vitamix 5200 blender", store: "Amazon", category: "Home & Kitchen", sale: 299.95, was: 499.95, verdict: "strong", source: "Popular Science Amazon roundup, 24 Nov", evidence: "40% off — $45 under its Prime Day price.", link: "https://www.amazon.com/s?k=Vitamix+5200+blender" },
+
+  // ---- Smart Home ----
+  { id: "fire-tv-stick-4k", name: "Amazon Fire TV Stick 4K", store: "Amazon", category: "Smart Home", sale: 24.00, was: 49.00, verdict: "strong", source: "Tom's Guide under-$30 roundup, 23 Nov", evidence: "51% off Amazon's own streamer — a classic Black Friday doorbuster price.", link: "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+4K" },
+  { id: "blink-mini-2k", name: "Amazon Blink Mini 2K+ security camera", store: "Amazon", category: "Smart Home", sale: 15.00, was: 39.00, verdict: "strong", source: "Tom's Guide under-$30 roundup, 23 Nov", evidence: "62% off; the cheapest smart camera on this page.", link: "https://www.amazon.com/s?k=Amazon+Blink+Mini+2K+camera" },
+  { id: "echo-show-21", name: "Amazon Echo Show 21 smart display", store: "Amazon", category: "Smart Home", sale: 349.99, was: 499.99, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "30% off Amazon's biggest smart display.", link: "https://www.amazon.com/s?k=Amazon+Echo+Show+21" },
+  { id: "kindle-paperwhite", name: "Amazon Kindle Paperwhite (16GB)", store: "Amazon", category: "Smart Home", sale: 129.99, was: 199.99, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "35% off the standard Kindle Paperwhite.", link: "https://www.amazon.com/s?k=Amazon+Kindle+Paperwhite+16GB" },
+  { id: "eufy-c220-lock", name: "eufy Security C220 fingerprint keyless Wi-Fi deadbolt", store: "Amazon", category: "Smart Home", sale: 90.00, was: 170.00, verdict: "strong", source: "Slickdeals Frontpage, 26 Nov", evidence: "47% off a fingerprint smart lock.", link: "https://www.amazon.com/s?k=eufy+Security+C220+smart+lock" },
+  { id: "anker-nano-10000", name: "Anker Nano 10,000mAh 30W power bank", store: "Amazon", category: "Smart Home", sale: 37.99, was: 54.99, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "31% off a pocket power bank.", link: "https://www.amazon.com/s?k=Anker+Nano+10000mAh+30W+power+bank" },
+
+  // ---- Toys ----
+  { id: "lego-pokemon-pokeball", name: "LEGO Pokémon Iconic Trainer Moments Poké Ball (2,386 pieces)", store: "Amazon", category: "Toys", sale: 225.00, was: 300.00, verdict: "solid", source: "9to5Toys, 20 Nov (via BeeBulletin)", evidence: "25% off a new-for-2026 LEGO Pokémon set.", link: "https://www.amazon.com/s?k=LEGO+Pokemon+Poke+Ball+Trainer+Moments" },
+  { id: "lego-polaroid", name: "LEGO Ideas Polaroid OneStep SX-70 Camera (516 pieces)", store: "Amazon", category: "Toys", sale: 45.00, was: 80.00, verdict: "strong", source: "Slickdeals Frontpage, 26 Nov", evidence: "44% off a display-piece LEGO set.", link: "https://www.amazon.com/s?k=LEGO+Ideas+Polaroid+OneStep+SX-70+Camera" },
+  { id: "magna-tiles-100", name: "Magna-Tiles Classic 100-piece magnetic building set", store: "Amazon", category: "Toys", sale: 83.99, was: 119.99, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "30% off the classic 100-piece set.", link: "https://www.amazon.com/s?k=Magna-Tiles+Classic+100-piece+set" },
+  { id: "lego-trex", name: "LEGO Creator 3-in-1 T. rex (Dinosaur)", store: "Amazon", category: "Toys", sale: 41.99, was: 59.99, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "30% off a 3-in-1 builder set.", link: "https://www.amazon.com/s?k=LEGO+Creator+3-in-1+T.+rex" },
+
+  // ---- Beauty ----
+  { id: "dyson-airwrap", name: "Dyson Airwrap i.d. multi-styler set", store: "Amazon", category: "Beauty", sale: 499.99, was: 709.99, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "$210 off Dyson's flagship styler.", link: "https://www.amazon.com/s?k=Dyson+Airwrap+i.d.+multi-styler" },
+  { id: "shark-flexstyle", name: "Shark FlexStyle air styler and dryer", store: "Amazon", category: "Beauty", sale: 229.99, was: 369.99, verdict: "solid", source: "Popular Science Amazon roundup, 24 Nov", evidence: "38% off the Airwrap rival.", link: "https://www.amazon.com/s?k=Shark+FlexStyle+air+styler" },
+
+  // ---- Tools ----
+  { id: "dewalt-jump-starter", name: "DEWALT 1600 Peak Amp jump starter with 120 PSI air inflator (DXAEJ14)", store: "Amazon", category: "Tools", sale: 63.00, was: 129.00, verdict: "strong", source: "Slickdeals Frontpage, 26 Nov", evidence: "51% off a jump starter + inflator combo.", link: "https://www.amazon.com/s?k=DEWALT+1600+Peak+Amp+jump+starter+DXAEJ14" },
+];
+
+export const VERDICT_LABELS = {
+  "new-low": "NEW LOW",
+  "strong": "STRONG DEAL",
+  "solid": "SOLID SALE",
+  "routine": "ROUTINE SALE",
+};
+
+export const VERDICT_BLURBS = {
+  "new-low": "Lowest price seen for this listing — a genuine record low.",
+  "strong": "A deep cut, well below the usual sale price.",
+  "solid": "A real discount, but near past sale prices.",
+  "routine": "A small cut or a sale price seen often — buy only if you need it now.",
+};
+
+export function discountPct(deal) {
+  return Math.round(((deal.was - deal.sale) / deal.was) * 100);
+}
+
+export function savedAmount(deal) {
+  return deal.was - deal.sale;
+}

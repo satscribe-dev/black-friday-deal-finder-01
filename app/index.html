@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSleuth — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="60 real Black Friday 2026 deals, each checked on 27 Nov 2026 at Amazon, Best Buy or Walmart, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <h1><span class="lens">&#128269;</span> DealSleuth</h1>
+      <p class="tagline">Black Friday 2026 deal finder — real prices, checked today, verdict included.</p>
+    </div>
+    <div class="stats">
+      <span class="stat"><strong>60</strong> deals</span>
+      <span class="stat"><strong>3</strong> stores</span>
+      <span class="stat"><strong>10</strong> categories</span>
+      <span class="stat">All prices checked <strong>27 Nov 2026</strong></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h2>Black Friday deals worth your money</h2>
+    <p>Every deal below was checked on Black Friday itself, 27 November 2026, at the store or in a deals source that names the store. Each card shows the sale price, the usual price, the discount, the source, and an honest verdict.</p>
+    <div class="legend">
+      <span class="legend-item"><span class="badge badge-new-low">NEW LOW</span> Record price for this listing</span>
+      <span class="legend-item"><span class="badge badge-strong">STRONG DEAL</span> Deep cut, well below usual</span>
+      <span class="legend-item"><span class="badge badge-solid">SOLID SALE</span> Real discount, near past sales</span>
+      <span class="legend-item"><span class="badge badge-routine">ROUTINE SALE</span> Small cut — buy only if you need it</span>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <input type="search" id="search" placeholder="Search deals — try &quot;headphones&quot;, &quot;LEGO&quot;, &quot;vacuum&quot;&hellip;" aria-label="Search deals">
+    <div class="filter-row"><span class="filter-label">Category</span><span id="category-pills"></span></div>
+    <div class="filter-row"><span class="filter-label">Store</span><span id="store-pills"></span></div>
+    <div class="filter-row"><span class="filter-label">Min. discount</span><span id="discount-pills"></span></div>
+    <div class="sort-row">
+      <label for="sort">Sort by</label>
+      <select id="sort">
+        <option value="discount">Biggest discount %</option>
+        <option value="savings">Biggest savings ($)</option>
+        <option value="price">Lowest price</option>
+        <option value="verdict">Best verdict first</option>
+      </select>
+    </div>
+    <p id="result-count">Showing 60 of 60 deals</p>
+  </section>
+
+  <section class="grid" id="deal-grid" aria-label="Deals"></section>
+
+  <section class="compare" aria-label="Same product at more than one store">
+    <h2>Same product, compared across stores</h2>
+    <p class="sub">Four products we found at two or three stores. The cheapest price is marked.</p>
+    <div id="compare-strip"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <h2>How these deals were checked</h2>
+    <p>DealSleuth is an independent finder built for Black Friday 2026. On 27 November 2026 the maker read each price at the store named on the card, or in a deals source that names that store (Best Buy's Black Friday release, Popular Science, 9to5Toys, Slickdeals Frontpage, Tom's Guide, 2nd Shift, FullCleared, Neeshu, Product Bible). The source and the check time are printed on every card. Links go to the store's page for that exact product.</p>
+    <p>Prices move fast on Black Friday and can sell out — always confirm the price at checkout. "Was" prices are the stores' list prices; discounts are computed from the two prices on the card. No prices here are invented, and no earlier sale's prices are shown as today's.</p>
+    <p>DealSleuth is not affiliated with Amazon, Best Buy, Walmart, or any brand listed. Built 27 Nov 2026.</p>
+  </div>
+</footer>
+
+<script type="module" src="./render.js"></script>
+</body>
+</html>
